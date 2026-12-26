@@ -256,7 +256,7 @@
     <div class="navlinks">
       <a href="#story" data-nav="story">My Story</a><a href="#results" data-nav="results">Track Record</a><a href="#method" data-nav="method">How I Work</a><a href="#listings" data-nav="listings">Listings</a><a href="#pulse" data-nav="pulse">Market Pulse</a><a href="#learn" data-nav="learn">Videos</a><a href="#ec" data-nav="ec">EC Check</a>
     </div>
-    <a class="navcta" href="#chat">Let's have a chat</a>
+    <a class="navcta" href="#book" data-nav="book">Book a chat</a>
   </nav>
 </header>
 
@@ -270,7 +270,7 @@
       <h1>I look at homes for you the way I look at them for <em>my own family</em>.</h1>
       <p class="hero-sub">I help families move into a bigger home. That means selling the one you're in, choosing the next one, and making the numbers between them work. Most of my clients find me through my videos.</p>
       <div class="hero-actions">
-        <a href="#chat" class="btn btn-primary">Let's have a chat</a>
+        <a href="#book" class="btn btn-primary">Book a discovery chat</a>
         <a href="#story" class="btn btn-ghost">Read my story</a>
       </div>
       <div class="hero-stats">
@@ -332,7 +332,10 @@
   <div class="wrap">
     <div class="kicker"><span class="eyebrow">How I work</span><span class="rule"></span></div>
     <h2 class="section-title">I don't decide based on how a place feels.</h2>
-    <p class="lede">A showflat is built to make you feel something. It works on me too. So I put every home through the same checks instead. When two places feel equally right, that's what tells us which one actually is.</p>
+    <div style="display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,.9fr);gap:clamp(24px,4vw,52px);align-items:center;margin-bottom:8px">
+      <p class="lede" style="margin:0">A showflat is built to make you feel something. It works on me too. So I put every home through the same checks instead. When two places feel equally right, that's what tells us which one actually is.</p>
+      <div class="bk-shot" style="max-width:290px;justify-self:end"><img src="about-window.jpg" alt="Elizabeth at a window in a viewing" loading="lazy"></div>
+    </div>
 
     <div class="fw-cards">
       <div class="fw-card">
@@ -430,6 +433,7 @@
       <div class="kicker"><span class="eyebrow">Rather write than talk?</span><span class="rule"></span></div>
       <h2 class="section-title">Send me a note instead.</h2>
       <p class="lede" style="margin-bottom:34px;">If you'd rather not put a call in the diary yet, this works too. Tell me roughly where you are and I'll come back to you.</p>
+      <div class="bk-shot" style="max-width:260px;margin-bottom:26px"><img src="hello-door.jpg" alt="Elizabeth at the door of a unit" loading="lazy"></div>
       <div class="contact-channels">
         <a class="channel" href="https://wa.me/6587746637"><div class="ic">&#128172;</div><div><div class="channel-label">WhatsApp</div><div class="channel-value">8774 6637</div></div></a>
         <a class="channel" href="https://instagram.com/elizabethxhome"><div class="ic">&#128247;</div><div><div class="channel-label">Instagram</div><div class="channel-value">@elizabethxhome</div></div></a>
@@ -633,10 +637,15 @@
 <div class="page" id="page-ec">
 
 <section class="ec-hero">
-  <div class="wrap">
-    <div class="kicker"><span class="eyebrow">Free &middot; About two minutes</span><span class="rule"></span></div>
-    <h1>Are you ready to buy an EC?</h1>
-    <p class="lede">Give me a few numbers and I'll show you what you could buy, what you'd need, and how much you'd have left. No obligation, and I'll come back to you personally.</p>
+  <div class="wrap" style="display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(26px,4vw,56px);align-items:center">
+    <div>
+      <div class="kicker"><span class="eyebrow">Free &middot; About two minutes</span><span class="rule"></span></div>
+      <h1>Are you ready to buy an EC?</h1>
+      <p class="lede">Give me a few numbers and I'll show you what you could buy, what you'd need, and how much you'd have left. No obligation, and I'll come back to you personally.</p>
+    </div>
+    <div class="bk-shot" style="max-width:320px;justify-self:end">
+      <img src="ec-desk.jpg" alt="Elizabeth working through numbers at her desk">
+    </div>
   </div>
 </section>
 
@@ -748,7 +757,7 @@
     </div>
     <div>
       <a class="btn btn-primary" id="ecwa" href="https://wa.me/6587746637" target="_blank" rel="noopener" style="justify-content:center">Send my result on WhatsApp</a>
-      <p style="font-size:13.5px;color:var(--soft);margin-top:14px">Or call me on 8774 6637, or <a href="https://calendar.app.google/w9dkjJQBYu17EDHJ8" target="_blank" rel="noopener" style="color:var(--ink);font-weight:600">book a discovery chat</a>.</p>
+      <p style="font-size:13.5px;color:var(--soft);margin-top:14px">Or call me on 8774 6637, or <a href="#book" style="color:var(--ink);font-weight:600">book a discovery chat</a>.</p>
     </div>
   </div>
 </section>
@@ -1009,6 +1018,198 @@
 
 </div><!-- /page-system -->
 
+<style>
+  /* ───────── Book a discovery chat ───────── */
+  .bk-shot{border-radius:4px; overflow:hidden; border:1px solid var(--line);}
+  .bk-shot img{width:100%; display:block; aspect-ratio:4/5; object-fit:cover;}
+  .bk-hero{padding:56px 0 0;}
+  .bk-hero .in{display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,.85fr); gap:clamp(28px,4.5vw,60px); align-items:center;}
+  .bk-hero h1{font-family:'Fraunces',serif; font-weight:400; font-size:clamp(32px,4.6vw,52px); line-height:1.06; letter-spacing:-.02em; margin:14px 0 18px;}
+  .bk-hero h1 em{font-style:italic; color:var(--rust);}
+  .bk-hero .lede{font-size:17.5px; max-width:46ch;}
+  .bk-shot{border-radius:4px; overflow:hidden; border:1px solid var(--line);}
+  .bk-shot img{width:100%; display:block; aspect-ratio:4/5; object-fit:cover;}
+  .bk-facts{display:flex; flex-wrap:wrap; gap:10px; margin-top:24px;}
+  .bk-facts span{font-family:'IBM Plex Mono',monospace; font-size:11.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--soft); border:1px solid var(--line); border-radius:40px; padding:7px 14px;}
+
+  .bk-what{display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; margin-top:28px;}
+  .bk-card{border:1px solid var(--line); border-radius:4px; padding:24px 26px; background:var(--white);}
+  .bk-card .n{font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:.12em; color:var(--brass); text-transform:uppercase;}
+  .bk-card h4{font-family:'Fraunces',serif; font-weight:500; font-size:18px; margin:9px 0 8px;}
+  .bk-card p{font-size:14.5px; color:var(--soft); line-height:1.55;}
+
+  .bk-embed{border:1px solid var(--line); border-radius:4px; background:var(--white); overflow:hidden; margin-top:26px;}
+  .bk-form{padding:clamp(22px,3vw,34px);}
+  .bk-step{display:grid; grid-template-columns:30px minmax(0,1fr); gap:16px; padding-bottom:28px; margin-bottom:28px; border-bottom:1px solid var(--line);}
+  .bk-n{width:28px; height:28px; border-radius:50%; background:var(--ink); color:var(--white); display:flex; align-items:center; justify-content:center; font-family:'IBM Plex Mono',monospace; font-size:13px;}
+  .bk-step h4{font-family:'Fraunces',serif; font-weight:500; font-size:19px;}
+  .bk-sub{font-size:13.5px; color:var(--soft); margin:4px 0 16px;}
+  .bk-day{margin-bottom:16px;}
+  .bk-day .d{font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--soft); margin-bottom:8px;}
+  .bk-times{display:flex; flex-wrap:wrap; gap:8px;}
+  .bk-t{font:500 14px 'IBM Plex Sans',sans-serif; padding:9px 15px; border:1px solid var(--edge); border-radius:40px; background:var(--white); color:var(--ink); cursor:pointer; transition:border-color .12s,background .12s;}
+  .bk-t:hover{border-color:var(--ink);}
+  .bk-t[aria-pressed="true"]{background:var(--ink); color:var(--white); border-color:var(--ink);}
+  .bk-fs{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px 18px;}
+  .bk-q{display:flex; flex-direction:column;}
+  .bk-q label{font-weight:600; font-size:14px; margin-bottom:7px;}
+  .bk-box{display:flex; align-items:center; border:1px solid var(--edge); border-radius:3px; background:var(--white); padding-left:14px;}
+  .bk-box:focus-within{border-color:var(--ink); box-shadow:inset 0 0 0 1px var(--ink);}
+  .bk-box span{color:var(--soft); font-size:14px; white-space:nowrap;}
+  .bk-box input{flex:1; border:0; background:none; color:inherit; font:500 16px 'IBM Plex Sans',sans-serif; height:48px; padding:0 10px 0 7px; outline:0; min-width:0;}
+  .bk-box input:first-child{padding-left:0;}
+  .bk-box input::placeholder{color:#9A958D; font-weight:400;}
+  .bk-sel{width:100%; height:48px; border:1px solid var(--edge); border-radius:3px; background:var(--white); color:inherit; font:500 15px 'IBM Plex Sans',sans-serif; padding:0 38px 0 14px; appearance:none;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='13' height='8' fill='none' stroke='%231C1B19' stroke-width='1.6'%3E%3Cpath d='M1 1l5.5 5.5L12 1'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:right 15px center;}
+  .bk-area{border:1px solid var(--edge); border-radius:3px; background:var(--white); color:inherit; font:400 15px 'IBM Plex Sans',sans-serif; padding:12px 14px; outline:0; resize:vertical;}
+  .bk-area:focus{border-color:var(--ink); box-shadow:inset 0 0 0 1px var(--ink);}
+  .bk-go{display:flex; flex-wrap:wrap; gap:12px 20px; align-items:center;}
+  .bk-consent{flex-basis:100%; display:flex; gap:11px; align-items:flex-start; font-size:13.5px; color:var(--soft); line-height:1.5; cursor:pointer;}
+  .bk-consent input{width:18px; height:18px; accent-color:var(--ink); flex:none; margin:2px 0 0;}
+  .bk-err{color:var(--rust); font-weight:600; font-size:14.5px; flex-basis:100%; margin:0;}
+  .bk-pick{font-size:13.5px; color:var(--soft); margin:0;}
+  @media(max-width:620px){ .bk-fs{grid-template-columns:1fr;} .bk-step{grid-template-columns:1fr; gap:10px;} .bk-n{display:none;}
+    .bk-t{padding:13px 18px; font-size:15px;} .bk-times{gap:10px;} }
+  .bk-embed iframe{display:block; width:100%; height:640px; border:0;}
+  .bk-fallback{padding:clamp(28px,4vw,46px); text-align:center;}
+  .bk-fallback h3{font-family:'Fraunces',serif; font-weight:500; font-size:21px; margin-bottom:10px;}
+  .bk-fallback p{color:var(--soft); font-size:15px; max-width:46ch; margin:0 auto 22px;}
+  .bk-note{font-size:13px; color:var(--soft); margin-top:14px;}
+  .bk-side{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,300px); gap:clamp(24px,4vw,52px); align-items:start;}
+  @media(max-width:860px){ .bk-hero .in,.bk-side{grid-template-columns:1fr;} .bk-embed iframe{height:720px;} }
+</style>
+
+<div class="page" id="page-book">
+
+<section class="bk-hero">
+  <div class="wrap in">
+    <div>
+      <div class="kicker"><span class="eyebrow">Discovery Chat &middot; 20 minutes &middot; Free</span></div>
+      <h1>Tell me where you're hoping to <em>end up</em>.</h1>
+      <p class="lede">I'm Elizabeth. I help families in an HDB move into a bigger home: selling the one you're in, choosing the next one, and making the numbers between them work.</p>
+      <p class="lede" style="margin-top:14px">A discovery chat is how we find out whether I'm the right person for what you're planning. No pitch, no pressure. If I'm not the right fit, I'll say so, and I usually know someone who is.</p>
+      <div class="bk-facts"><span>20 minutes</span><span>Video or phone</span><span>No obligation</span></div>
+    </div>
+    <div class="bk-shot"><img src="book-chat.jpg" alt="Elizabeth talking with a client at a dining table"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+  <div class="wrap">
+    <div class="kicker"><span class="eyebrow">What we'll cover</span><span class="rule"></span></div>
+    <h2 class="section-title">Twenty minutes, three questions.</h2>
+    <div class="bk-what">
+      <div class="bk-card"><span class="n">01</span><h4>Where you are now</h4><p>What you own, roughly where your numbers sit, and when you're thinking of moving. Rough figures are fine.</p></div>
+      <div class="bk-card"><span class="n">02</span><h4>Where you want to be</h4><p>The home, the area, the schools, the space you're short of. What would make the move worth it.</p></div>
+      <div class="bk-card"><span class="n">03</span><h4>Whether it adds up</h4><p>An honest read on whether the plan works, what's missing, and what I'd do first if it were my own family.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+  <div class="wrap bk-side">
+    <div>
+      <div class="kicker"><span class="eyebrow">Pick a time</span><span class="rule"></span></div>
+      <h2 class="section-title">Choose a slot that suits you.</h2>
+      <p class="lede" style="margin-top:10px">These are my real open times. Pick one and it goes straight into both our calendars, and you'll get a confirmation by email.</p>
+
+      <div class="bk-embed" id="bkEmbed">
+
+        <div id="bkLoad" class="bk-fallback">
+          <p style="margin:0">Loading my open times&hellip;</p>
+        </div>
+
+        <form id="bkForm" class="bk-form" hidden>
+          <div class="bk-step">
+            <span class="bk-n">1</span>
+            <div>
+              <h4>Pick a time</h4>
+              <p class="bk-sub">All times are Singapore time. Each chat runs 20 minutes.</p>
+              <div id="bkDays"></div>
+              <input type="hidden" id="bkSlot">
+            </div>
+          </div>
+
+          <div class="bk-step">
+            <span class="bk-n">2</span>
+            <div>
+              <h4>Your details</h4>
+              <p class="bk-sub">So I know who I'm meeting, and can send the invite.</p>
+              <div class="bk-fs">
+                <div class="bk-q"><label for="bkName">Your name</label>
+                  <div class="bk-box"><input id="bkName" type="text" autocomplete="name" placeholder="Your name"></div></div>
+                <div class="bk-q"><label for="bkPhone">Mobile number</label>
+                  <div class="bk-box"><span>+65</span><input id="bkPhone" type="tel" inputmode="tel" maxlength="9" autocomplete="tel" placeholder="8123 4567"></div></div>
+                <div class="bk-q" style="grid-column:1/-1"><label for="bkEmail">Email</label>
+                  <div class="bk-box"><input id="bkEmail" type="email" autocomplete="email" placeholder="you@email.com"></div></div>
+                <div class="bk-q" style="grid-column:1/-1"><label for="bkOwns">What do you own right now?</label>
+                  <select class="bk-sel" id="bkOwns">
+                    <option value="">Choose one</option>
+                    <option>HDB flat</option>
+                    <option>Executive condominium</option>
+                    <option>Private condo or apartment</option>
+                    <option>Landed property</option>
+                    <option>Nothing yet, renting or living with family</option>
+                  </select></div>
+                <div class="bk-q" style="grid-column:1/-1"><label for="bkNote">Anything you'd like me to know? <span style="font-weight:400;color:var(--soft)">Optional</span></label>
+                  <textarea class="bk-area" id="bkNote" rows="3" placeholder="Where you are now, where you're hoping to end up, anything you're stuck on."></textarea></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bk-go">
+            <label class="bk-consent"><input type="checkbox" id="bkOk">
+              <span>I'd like Elizabeth to contact me about this chat. She'll use my details for that and won't pass them to anyone else.</span></label>
+            <p class="bk-err" id="bkErr" role="alert" hidden></p>
+            <button type="submit" class="btn btn-primary" id="bkSubmit">Book my chat</button>
+            <p class="bk-pick" id="bkPicked"></p>
+          </div>
+        </form>
+
+        <div id="bkDone" class="bk-fallback" hidden>
+          <h3 id="bkDoneH">You're booked.</h3>
+          <p id="bkDoneP"></p>
+          <a class="btn btn-ghost" id="bkDoneWa" href="#" target="_blank" rel="noopener">Message me before then</a>
+        </div>
+
+        <div class="bk-fallback" id="bkFallback" hidden>
+          <h3>Let's find a time</h3>
+          <p>My calendar isn't loading just now. Send me a message and we'll sort one out between us.</p>
+          <a class="btn btn-primary" id="bkLink" href="#" target="_blank" rel="noopener">Message me on WhatsApp</a>
+        </div>
+
+      </div>
+
+      <p class="bk-note">Can't find a time that works? <a href="#" id="bkWa" style="color:var(--ink);font-weight:600">Message me on WhatsApp</a> and we'll sort something out.</p>
+    </div>
+
+    <div>
+      <div class="bk-shot"><img src="book-notes.jpg" alt="Elizabeth making notes at home" loading="lazy"></div>
+      <p style="font-size:14px;color:var(--soft);line-height:1.6;margin-top:16px">I write up what we talk about afterwards and send it over, so you've got something to think about rather than just a nice conversation.</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section>
+  <div class="wrap">
+    <div class="kicker"><span class="eyebrow">Before we talk</span><span class="rule"></span></div>
+    <h2 class="section-title">Two things worth doing first.</h2>
+    <div class="bk-what" style="margin-top:24px">
+      <div class="bk-card"><h4>Run the EC check</h4><p>If an executive condo is on your list, the readiness check gives us both a starting number to work from.<br><br><a href="#ec" style="color:var(--ink);font-weight:600">Take the check &rarr;</a></p></div>
+      <div class="bk-card"><h4>Read my story</h4><p>How I work comes out of how I live. Worth five minutes if you want to know who you're talking to.<br><br><a href="#story" style="color:var(--ink);font-weight:600">Read it &rarr;</a></p></div>
+    </div>
+  </div>
+</section>
+
+</div><!-- /page-book -->
+
+
 
 
 
@@ -1019,7 +1220,7 @@
     <h2>Tell me where you're hoping to end up.</h2>
     <p>Twenty minutes, just to talk it through. If I'm not the right person for what you're planning, I'll say so. I usually know someone who is.</p>
     <div class="cta-actions">
-      <a class="btn btn-primary" href="https://calendar.app.google/w9dkjJQBYu17EDHJ8">Book a chat with me</a>
+      <a class="btn btn-primary" href="#book">Book a chat with me</a>
       <a class="btn btn-ghost" href="https://wa.me/6587746637">WhatsApp me instead</a>
     </div>
   </div>
@@ -1067,6 +1268,12 @@ const CONFIG = {
      PRODUCT_DEADLINE is optional: a real date your offer ends, as
      "2027-01-31". Leave it "" for no countdown. Never set a date that
      rolls forward on its own, that is lying to your buyers.          */
+  /* The booking form on #book. Paste the web app URL from
+     apps-script-booking.gs here, the one ending in /exec. It reads your
+     real free time and writes the appointment into your calendar.
+     Until you fill this in, the page offers WhatsApp instead.          */
+  BOOKING_API: "",
+
   PRODUCT_BUY_URL: "",
   PRODUCT_DEADLINE: ""
 };
@@ -1084,10 +1291,11 @@ const TITLES = {
   home:"Elizabeth Chua | Upgrading Families, Singapore",
   story:"My Story | Elizabeth Chua",
   ec:"Are you ready to buy an EC? | Elizabeth Chua",
-  system:"[Product name] | Elizabeth Chua"
+  system:"[Product name] | Elizabeth Chua",
+  book:"Book a discovery chat | Elizabeth Chua"
 };
 
-const PAGES = ["home","story","ec","system"];
+const PAGES = ["home","story","ec","system","book"];
 function route(){
   const hash = (location.hash || "#home").slice(1);
   const page = (PAGES.includes(hash) && hash !== "home") ? hash : "home";
@@ -1625,6 +1833,147 @@ $('echomes').addEventListener('change', e => { pick = +e.target.value; draw();
                              : `${h}h ${m}m left at this price`;
     };
     tickTime(); setInterval(tickTime, 30000);
+  }
+}
+
+/* ───────── Booking page: real slots, straight into her calendar ─────────
+   Talks to the Apps Script web app with JSONP, because Apps Script can't
+   send CORS headers. That means we can READ the reply, so the visitor is
+   told if their slot was taken while they were typing.                   */
+{
+  const $b = i => document.getElementById(i);
+  const waLink = t => "https://wa.me/6587746637?text=" + encodeURIComponent(t);
+
+  /* every book-a-chat button points at the booking page */
+  const fb = $b('bkLink');
+  if(fb) fb.href = waLink("Hi Elizabeth, I'd like to book a discovery chat. When are you free?");
+
+  let picked = null, slots = [];
+
+  /* JSONP: Apps Script replies by calling the function we name */
+  function ask(params, done, fail){
+    const cb = 'bkcb' + Math.random().toString(36).slice(2);
+    const t = setTimeout(() => { cleanup(); fail && fail('timeout'); }, 12000);
+    function cleanup(){ clearTimeout(t); delete window[cb]; sc.remove(); }
+    window[cb] = d => { cleanup(); done(d); };
+    const q = Object.entries(params).map(([k,v]) => k + '=' + encodeURIComponent(v)).join('&');
+    const sc = document.createElement('script');
+    sc.src = CONFIG.BOOKING_API + '?callback=' + cb + '&' + q;
+    sc.onerror = () => { cleanup(); fail && fail('network'); };
+    document.body.appendChild(sc);
+  }
+
+  const DAY = { weekday:'long', day:'numeric', month:'long' };
+  const TIME = { hour:'numeric', minute:'2-digit', hour12:true, timeZone:'Asia/Singapore' };
+  const fmtDay  = d => d.toLocaleDateString('en-SG', {...DAY, timeZone:'Asia/Singapore'});
+  const fmtTime = d => d.toLocaleTimeString('en-SG', TIME).replace(' ', '').toLowerCase();
+
+  function drawSlots(list){
+    slots = list.map(s => new Date(s)).filter(d => !isNaN(d));
+    if(!slots.length){
+      $b('bkLoad').hidden = true;
+      $b('bkFallback').hidden = false;
+      $b('bkFallback').querySelector('h3').textContent = "No open times just now";
+      $b('bkFallback').querySelector('p').textContent =
+        "I don't have anything free in the next couple of weeks. Send me a message and we'll find something.";
+      return;
+    }
+    const byDay = new Map();
+    slots.forEach(d => {
+      const k = fmtDay(d);
+      if(!byDay.has(k)) byDay.set(k, []);
+      byDay.get(k).push(d);
+    });
+    $b('bkDays').innerHTML = [...byDay].map(([day, times]) => `
+      <div class="bk-day"><div class="d">${day}</div><div class="bk-times">
+        ${times.map(d => `<button type="button" class="bk-t" aria-pressed="false" data-iso="${d.toISOString()}">${fmtTime(d)}</button>`).join('')}
+      </div></div>`).join('');
+    $b('bkLoad').hidden = true;
+    $b('bkForm').hidden = false;
+  }
+
+  $b('bkDays') && $b('bkDays').addEventListener('click', e => {
+    const b = e.target.closest('.bk-t'); if(!b) return;
+    document.querySelectorAll('.bk-t').forEach(x => x.setAttribute('aria-pressed','false'));
+    b.setAttribute('aria-pressed','true');
+    picked = b.dataset.iso;
+    $b('bkSlot').value = picked;
+    $b('bkPicked').textContent = fmtDay(new Date(picked)) + ', ' + fmtTime(new Date(picked));
+    $b('bkErr').hidden = true;
+  });
+
+  const phoneBox = $b('bkPhone');
+  phoneBox && phoneBox.addEventListener('input', () => {
+    const d = phoneBox.value.replace(/\D/g,'').slice(0,8);
+    phoneBox.value = d.length > 4 ? d.slice(0,4) + ' ' + d.slice(4) : d;
+  });
+
+  function check(){
+    const email = $b('bkEmail').value.trim();
+    const phone = $b('bkPhone').value.replace(/\D/g,'');
+    const e = !picked                        ? 'Pick a time first.'
+            : !$b('bkName').value.trim()     ? 'Please tell me your name.'
+            : phone.length !== 8             ? 'Please enter an 8-digit mobile number.'
+            : !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) ? 'Please check your email address.'
+            : !$b('bkOwns').value            ? 'Please pick what you own right now.'
+            : !$b('bkOk').checked            ? 'Please tick the box so I can get back to you.'
+            : null;
+    $b('bkErr').hidden = !e;
+    if(e) $b('bkErr').textContent = e;
+    return !e;
+  }
+
+  const form = $b('bkForm');
+  form && form.addEventListener('submit', ev => {
+    ev.preventDefault();
+    if(!check()) return;
+    const btn = $b('bkSubmit'), was = btn.textContent;
+    btn.disabled = true; btn.textContent = 'Booking\u2026';
+
+    ask({
+      action:'book', start:picked,
+      name:  $b('bkName').value.trim(),
+      phone: $b('bkPhone').value.trim(),
+      email: $b('bkEmail').value.trim(),
+      owns:  $b('bkOwns').value,
+      note:  $b('bkNote').value.trim()
+    }, d => {
+      if(d && d.ok){
+        form.hidden = true;
+        $b('bkDone').hidden = false;
+        $b('bkDoneP').textContent = "I'll see you " + (d.when || fmtDay(new Date(picked)) + ', ' + fmtTime(new Date(picked)))
+          + ". The invite is on its way to your inbox, so check your spam if it hasn't landed.";
+        $b('bkDoneWa').href = waLink("Hi Elizabeth, I've just booked a discovery chat.");
+        $b('bkDone').scrollIntoView({behavior:'smooth', block:'center'});
+      } else {
+        btn.disabled = false; btn.textContent = was;
+        $b('bkErr').hidden = false;
+        $b('bkErr').textContent = d && d.reason === 'taken'
+          ? 'Someone just took that slot. Pick another and try again.'
+          : "That didn't go through. Please WhatsApp me on 8774 6637 and I'll book you in.";
+        if(d && d.reason === 'taken') load();
+      }
+    }, () => {
+      btn.disabled = false; btn.textContent = was;
+      $b('bkErr').hidden = false;
+      $b('bkErr').textContent = "That didn't go through. Please WhatsApp me on 8774 6637 and I'll book you in.";
+    });
+  });
+
+  function load(){
+    ask({action:'slots'},
+        d => d && d.ok ? drawSlots(d.slots || []) : showFallback(),
+        showFallback);
+  }
+  function showFallback(){
+    $b('bkLoad').hidden = true;
+    $b('bkForm').hidden = true;
+    $b('bkFallback').hidden = false;
+  }
+
+  if($b('bkEmbed')){
+    if(CONFIG.BOOKING_API) load();
+    else showFallback();
   }
 }
 
