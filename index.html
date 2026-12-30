@@ -42,6 +42,9 @@
   nav.wrap{display:flex; align-items:center; justify-content:space-between; padding-top:16px; padding-bottom:16px;}
   .brand{font-family:'Fraunces',serif; font-size:19px; font-weight:400;}
   .brand span{color:var(--rust);}
+  /* the header is sticky, so anchored sections need to stop below it
+     or their first 73px lands underneath */
+  section[id]{scroll-margin-top:92px;}
   .navlinks{display:flex; gap:22px; font-size:12.5px; line-height:1.2; align-items:center;}
   .navlinks a{opacity:.78; transition:opacity .2s; text-align:center; max-width:7.5em;}
   @media(max-width:1180px){ .navlinks{gap:16px; font-size:12px;} }
@@ -277,7 +280,7 @@
   <nav class="wrap">
     <a class="brand" href="#home">Elizabeth Chua <span>&middot;</span> Upgrading Families</a>
     <div class="navlinks">
-      <a href="#story" data-nav="story">My Story</a><a href="#results" data-nav="results">Track Record</a><a href="#method" data-nav="method">How I Work</a><a href="#checks" data-nav="checks">Free Checks</a><a href="#listings" data-nav="listings">Listings</a><a href="#pulse" data-nav="pulse">Market Pulse</a><a href="#learn" data-nav="learn">Videos</a><a href="#ec" data-nav="ec">EC Check</a>
+      <a href="#story" data-nav="story">My Story</a><a href="#results" data-nav="results">Track Record</a><a href="#method" data-nav="method">How I Work</a><a href="#checks" data-nav="checks">Free Checks</a><a href="#listings" data-nav="listings">Listings</a><a href="#pulse" data-nav="pulse">Market Pulse</a><a href="#learn" data-nav="learn">Videos</a><a href="#contact" data-nav="contact">Contact</a>
     </div>
     <a class="navcta" href="#book" data-nav="book">Book a chat</a>
   </nav>
@@ -1277,7 +1280,7 @@
       <p class="lede">Where you stand on MOP, what your flat could fetch, what's left after the bank and CPF take their share, and what that leaves you for the next place.</p>
     </div>
     <div class="bk-shot" style="max-width:320px;justify-self:end">
-      <img src="about-window.jpg" alt="Elizabeth at a window in a viewing">
+      <img src="hello-door.jpg" alt="Elizabeth at the door of a unit">
     </div>
   </div>
 </section>
@@ -1416,7 +1419,7 @@
       <p class="lede">What a bank would actually lend you, what it costs each month, and what that budget buys in the market as it stands. This assumes you've sold, or have nothing to sell.</p>
     </div>
     <div class="bk-shot" style="max-width:320px;justify-self:end">
-      <img src="ec-desk.jpg" alt="Elizabeth working through numbers at her desk">
+      <img src="book-notes.jpg" alt="Elizabeth working through figures">
     </div>
   </div>
 </section>
